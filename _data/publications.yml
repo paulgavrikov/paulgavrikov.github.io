@@ -17,7 +17,7 @@
   highlight: False
   short: "To address CLIP's failure to understand text negations, we propose a more reliable MLLMs-as-a-judge evaluation framework to replace flawed retrieval-based metrics. Furthermore, we demonstrate that we can improve CLIP's negation-aware behavior without fine-tuning by steering a newly identified negation direction within its embedding space at test time."
   details: <a href="http://arxiv.org/abs/2603.20554">arXiv</a> / <a href="https://github.com/fawazsammani/negation-steering">code</a>
-  image: images/small/tn_clip_neg.jpg
+  image: images/small/tn_clip_neg.png
 - publication:
   title: "VisualOverload: Visual Understanding of VLMs in Really Dense Scenes"
   authors: <b>Paul Gavrikov</b>, Wei Lin, M. Jehanzeb Mirza, Soumya Jahagirdar, Muhammad Huzaifa, Sivan Doveh, Serena Yeung-Levy, James Glass, Hilde Kuehne
@@ -77,7 +77,7 @@
   highlight: True
   short: "We investigate the generalization capabilities of neural networks from the perspective of shape bias, spectral biases, and the critical band. Our results show that even when we fix the architecture these indicators are not reliable predictors of generalization performance."
   details: <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Gavrikov_Can_Biases_in_ImageNet_Models_Explain_Generalization_CVPR_2024_paper.html">paper</a> / <a href="http://arxiv.org/abs/2404.01509">arXiv</a> / <a href="https://github.com/paulgavrikov/biases_vs_generalization">code</a>
-  image: images/small/tn_bias_v_generalization.jpg
+  image: images/small/tn_bias_v_generalization.png
 - publication:
   title: "Improving Native CNN Robustness with Filter Frequency Regularization"
   authors: Jovita Lukasik*, <b>Paul Gavrikov*</b>, Janis Keuper, Margret Keuper
