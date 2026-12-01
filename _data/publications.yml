@@ -1,4 +1,14 @@
 - publication:
+  title: "Steering What VLMs Should See Beyond the Limits of Prompting"
+  authors: <b>Paul Gavrikov</b>, Arnas Uselis, Jovita Lukasik, Simon Schrodi, Bernard Ghanem
+  paperlink: http://arxiv.org/abs/2611.39630
+  conference: "Preprint, 2026"
+  time: 2026
+  highlight: True
+  short: "We measure which visual cues VLMs rely on with seven cue conflicts across various features, and find that their biases vary widely and often differ from humans. Prompting steers some biases almost perfectly but fails on cues that are only weakly decodable from the visual tokens. To push past this bottleneck, we propose learnable steering tokens injected into the frozen vision encoder."
+  details: <a href="http://arxiv.org/abs/2611.39630">arXiv</a> / <a href="https://paulgavrikov.github.io/cuelimits">project</a>
+  image: images/small/tn_cuelimits.png
+- publication:
   title: "When Negation Is a Geometry Problem in Vision-Language Models"
   authors: Fawaz Sammani, Tzoulio Chamiti, <b>Paul Gavrikov</b>, Nikos Deligiannis
   paperlink: http://arxiv.org/abs/2603.20554

@@ -1,4 +1,7 @@
 - news_entry:
+  date: 11/2026
+  text: New preprint released <a href="https://arxiv.org/abs/2611.39630">Steering What VLMs Should See Beyond the Limits of Prompting</a>.
+- news_entry:
   date: 07/2026
   text: I have joined <a href="https://ivul.kaust.edu.sa/">KAUST</a> in Saudi Arabia as postdoc!
 - news_entry:
